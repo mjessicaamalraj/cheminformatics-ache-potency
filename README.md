@@ -63,6 +63,4 @@ Raw descriptors only partly reproduce the flags. This shows the flags are not tr
 - Scaffold-grouped folds give lower but more honest scores than random splits on this series-heavy data.
 - Outlier status reflects unusual physico-chemistry, not mechanism. p-values are not corrected across the headline tests.
 
-## Files
-`fig1_potency_distributions.png`, `fig2_regression_benchmark.png`, `fig3_classification_benchmark.png`, `fig4_pred_vs_measured.png`, `fig5_outliers_vs_potency.png`, `fig6_shap_potency_drivers.png`
 
